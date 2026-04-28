@@ -1,23 +1,23 @@
-Financial
+Risk and Control
 
-Drive measurable business value by ensuring AI solutions are accurate, scalable, and delivering intended outcomes.
+Ensure AI solutions are safe, compliant, and aligned with enterprise standards, especially in the evolving AI/Agent landscape.
 
 What I’ll do:
 
-* Validate that each solution delivers quantifiable business benefits
-* Reduce rework and inefficiencies through early quality interventions
-* Ensure reuse of validated components, test strategies, and evaluation models
-* Identify risks that could impact cost, timelines, or value realization
+* Embed quality and validation controls aligned with AI governance standards
+* Evaluate solutions for bias, reliability, and edge-case handling
+* Ensure adherence to architecture, security, and AI usage guidelines
+* Support definition of testing strategies for Agent-based systems
 
 How I’ll do it:
 
-* Define success metrics and acceptance criteria for each use case
-* Track defect leakage, rework effort, and production issues
-* Create reusable test assets, evaluation templates, and benchmarks
-* Collaborate in building the use case scorecard (quality dimension)
+* Collaborate with Architecture, Risk, and Control teams
+* Build validation frameworks for AI/Agent behaviour
+* Conduct risk-based testing and scenario simulations
+* Contribute to operating model and control plans
 
 Milestones:
 
-* Reduction in production defects / rework by X%
-* 100% of use cases have clearly defined and tracked success metrics
-* Contribution to £ value realization through quality-driven efficiency gains
+* Quality & validation controls integrated into AI operating model by Q2
+* All production apps meet defined risk & compliance standards
+* Established evaluation approach for Agent-based solutions by Q3

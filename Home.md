@@ -1,21 +1,36 @@
-People
+Build AI Quality & Evaluation Expertise
 
-Build a quality-first engineering culture that enables teams to deliver reliable, scalable AI solutions.
+Develop strong domain expertise in AI/Agent testing, evaluation, and governance to become a go-to expert.
 
-What I’ll do:
+Focus Areas:
 
-* Champion a shift-left quality mindset across teams
-* Upskill team members in AI testing, evaluation, and quality engineering practices
-* Create a culture of ownership, accountability, and continuous improvement
-* Position quality as a value driver, not a checkpoint
+* AI testing techniques (prompt testing, hallucination detection, bias evaluation)
+* Agent-based system validation
+* Understanding of AI risk, governance, and controls
 
-How I’ll do it:
-* Conduct training sessions on AI testing, prompt evaluation, and automation
-* Define role-based quality expectations and metrics
-* Mentor teams on best practices and reusable frameworks
-* Encourage collaboration across hubs and teams
+Actions:
+* Complete advanced learning in AI quality (internal + external)
+* Apply learnings to at least 3 live AI use cases
+* Document and publish best practices / frameworks
 
-Milestones:
-* 80%+ of team trained in AI quality & evaluation practices
-* Quality metrics included in regular performance and delivery reviews
-* Established community of practice for quality in AI Biz Apps
+Success Measures:
+* Recognised as SME for AI quality & evaluation within the hub
+* Contribute to org-level frameworks or standards
+
+Strengthen Strategic Thinking & Business Acumen
+
+Move from execution-focused to value-focused decision making.
+
+Focus Areas:
+* Understanding business case, ROI, and value realization
+* Linking quality metrics to business outcomes
+* Prioritisation of high-impact initiatives
+
+Actions:
+* Actively participate in use case evaluation / prioritisation discussions
+* Shadow / collaborate with business stakeholders
+* Translate quality insights into business impact narratives
+
+Success Measures:
+* Ability to challenge / influence use case decisions
+* Quality metrics directly tied to business KPIs

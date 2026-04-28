@@ -1,23 +1,21 @@
-Risk and Control
+People
 
-Ensure AI solutions are safe, compliant, and aligned with enterprise standards, especially in the evolving AI/Agent landscape.
+Build a quality-first engineering culture that enables teams to deliver reliable, scalable AI solutions.
 
 What I’ll do:
 
-* Embed quality and validation controls aligned with AI governance standards
-* Evaluate solutions for bias, reliability, and edge-case handling
-* Ensure adherence to architecture, security, and AI usage guidelines
-* Support definition of testing strategies for Agent-based systems
+* Champion a shift-left quality mindset across teams
+* Upskill team members in AI testing, evaluation, and quality engineering practices
+* Create a culture of ownership, accountability, and continuous improvement
+* Position quality as a value driver, not a checkpoint
 
 How I’ll do it:
-
-* Collaborate with Architecture, Risk, and Control teams
-* Build validation frameworks for AI/Agent behaviour
-* Conduct risk-based testing and scenario simulations
-* Contribute to operating model and control plans
+* Conduct training sessions on AI testing, prompt evaluation, and automation
+* Define role-based quality expectations and metrics
+* Mentor teams on best practices and reusable frameworks
+* Encourage collaboration across hubs and teams
 
 Milestones:
-
-* Quality & validation controls integrated into AI operating model by Q2
-* All production apps meet defined risk & compliance standards
-* Established evaluation approach for Agent-based solutions by Q3
+* 80%+ of team trained in AI quality & evaluation practices
+* Quality metrics included in regular performance and delivery reviews
+* Established community of practice for quality in AI Biz Apps

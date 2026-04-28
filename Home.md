@@ -1,22 +1,23 @@
-Customer
+Financial
 
-Ensure every AI Business App delivered is fit-for-purpose, measurable, and trusted, strengthening stakeholder confidence and accelerating adoption across the bank.
+Drive measurable business value by ensuring AI solutions are accurate, scalable, and delivering intended outcomes.
 
 What I’ll do:
 
-* Define and enforce quality standards across AI Biz Apps lifecycle (PoC → Pilot → Production)
-* Act as an independent evaluator to validate whether solutions truly solve business problems
-* Embed measurement frameworks to track success, usability, and impact
-* Partner with business & tech teams to ensure clarity of requirements and acceptance criteria
+* Validate that each solution delivers quantifiable business benefits
+* Reduce rework and inefficiencies through early quality interventions
+* Ensure reuse of validated components, test strategies, and evaluation models
+* Identify risks that could impact cost, timelines, or value realization
 
 How I’ll do it:
 
-* Introduce structured quality gates across PDLC
-* Participate in early-stage discussions to shape testable and measurable use cases
-* Conduct solution reviews, usability evaluations, and outcome validation
-* Build strong working relationships with product owners, engineers, and business sponsors
+* Define success metrics and acceptance criteria for each use case
+* Track defect leakage, rework effort, and production issues
+* Create reusable test assets, evaluation templates, and benchmarks
+* Collaborate in building the use case scorecard (quality dimension)
 
 Milestones:
-* 100% of AI Biz Apps pass defined quality & evaluation checkpoints before production
-* Evaluation frameworks embedded in all pilots and production use cases by Q2
-* Measurable improvement in user satisfaction / adoption metrics across key apps
+
+* Reduction in production defects / rework by X%
+* 100% of use cases have clearly defined and tracked success metrics
+* Contribution to £ value realization through quality-driven efficiency gains
